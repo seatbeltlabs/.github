@@ -1,6 +1,4 @@
-# Seatbelt Labs
-
-**Tools for good. Human agency.**
+[![Seatbelt Labs — Tools for good. Human agency.](https://raw.githubusercontent.com/seatbeltlabs/.github/main/profile/assets/banner.png)](https://seatbeltlabs.com/)
 
 We're an independent software studio building tools to help people understand, guide, and trust the technology they use.
 
